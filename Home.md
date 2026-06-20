@@ -16,6 +16,10 @@ Willkommen im Wiki des **MGD Divi 5 Dev** Skills. Ausführliche Anleitungen, Cod
 |-------|-------------|
 | [Divi Child-Theme erstellen](Divi-Child-Theme-erstellen) | Vollständige Ordnerstruktur, functions.php, lokale Fonts |
 | [WordPress-Plugin entwickeln](WordPress-Plugin-entwickeln) | Sicheres Plugin mit Nonces, AJAX, REST API |
+| [Divi Theme Builder](Divi-Theme-Builder) | Header, Footer, Single Post, Archive, CPT-Templates mit Conditions |
+| [Divi Design System](Divi-Design-System) | Global Colors, CSS Variables, Fluid Typography mit clamp(), Presets |
+| [Divi Canvas](Divi-Canvas) | Popups, Off-Canvas Menüs, Scroll-Trigger, Exit-Intent |
+| [Divi AI Workflow](Divi-AI-Workflow) | Divi AI sinnvoll einsetzen — kombiniert mit Claude Code, DSGVO |
 | [Animations-Stack](Animations-Stack) | GSAP, Three.js, AOS, Lenis, Alpine.js, Swiper — alle mit Divi-Fixes |
 | [GSAP SplitText](GSAP-SplitText) | Textanimationen: Zeichen, Wörter, Zeilen — mit Divi-Kompatibilität |
 | [Docker-Entwicklungsumgebung](Docker-Entwicklungsumgebung) | docker-compose.yml, WP-CLI, lokale WordPress-Entwicklung |
