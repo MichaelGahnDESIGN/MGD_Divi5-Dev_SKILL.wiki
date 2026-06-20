@@ -1,29 +1,54 @@
-# MGD Divi 5 Dev Skill — Wiki
+# MGD Divi 5 Dev — Wiki
 
-Willkommen im Wiki des MGD Divi 5 Dev Skills. Hier findest du detaillierte Dokumentation, Beispiele und Referenzen für die Arbeit mit WordPress und Divi 5.
+Willkommen im Wiki des **MGD Divi 5 Dev** Skills. Ausführliche Anleitungen, Code-Beispiele und Referenzen für professionelle Arbeit mit WordPress, Divi 5 und dem kompletten Animations-Stack.
 
-## Wiki-Seiten
+## Einstieg
 
-- [[Schnellstart]] — In 5 Minuten loslegen
-- [[Divi-Child-Theme erstellen]] — Schritt für Schritt
-- [[Animations-Stack]] — Three.js, GSAP, AOS, Lenis, Swiper, Alpine, Tilt
-- [[WordPress-Plugin entwickeln]] — Sicherheit, Hooks, REST API
-- [[DSGVO und Fonts]] — EU-konformes Arbeiten mit WordPress und Divi
-- [[Divi-Quirks und Fixes]] — Bekannte Probleme und deren Lösungen
-- [[Library-Referenz]] — Alle erlaubten Libraries mit Lizenz und Versionsnummer
-- [[Docker-Entwicklungsumgebung]] — Lokales Setup mit Docker
+| Seite | Beschreibung |
+|-------|-------------|
+| [Schnellstart](Schnellstart) | Installation und erste Schritte mit allen Slash-Commands |
+| [DSGVO und Fonts](DSGVO-und-Fonts) | Google Fonts ersetzen, lokale Fonts, DSGVO-Checkliste |
+| [Divi-Quirks und Fixes](Divi-Quirks-und-Fixes) | Bekannte Probleme und bewährte Lösungen |
+
+## Technische Anleitungen
+
+| Seite | Beschreibung |
+|-------|-------------|
+| [Divi Child-Theme erstellen](Divi-Child-Theme-erstellen) | Vollständige Ordnerstruktur, functions.php, lokale Fonts |
+| [WordPress-Plugin entwickeln](WordPress-Plugin-entwickeln) | Sicheres Plugin mit Nonces, AJAX, REST API |
+| [Animations-Stack](Animations-Stack) | GSAP, Three.js, AOS, Lenis, Alpine.js, Swiper — alle mit Divi-Fixes |
+| [Docker-Entwicklungsumgebung](Docker-Entwicklungsumgebung) | docker-compose.yml, WP-CLI, lokale WordPress-Entwicklung |
+| [Library-Referenz](Library-Referenz) | Alle Libraries: Lizenzen, Versionen, Download-Quellen |
+
+## Praxisbeispiele
+
+| Seite | Beschreibung |
+|-------|-------------|
+| [Unternehmenswebsite](Praxisbeispiel-Website) | Hero mit GSAP, Karten-Hover, Zähler-Animation, AJAX-Kontaktformular |
+| [App-Landingpage](Praxisbeispiel-App-Landingpage) | Three.js Partikel, horizontaler Feature-Scroll, Screenshot-Slider |
+| [WooCommerce Shop](Praxisbeispiel-WooCommerce) | Produkt-Animationen, Template-Overrides, DSGVO-Payments |
+
+---
 
 ## Grundregeln (immer gültig)
 
-1. Fonts und Libraries lokal hosten — kein CDN ohne explizite Erlaubnis
-2. Keine Google Fonts direkt (DSGVO!)
-3. Nur MIT/freie Lizenzen — kommerziell nutzbar
-4. Nonces, Sanitization, Escaping bei jedem Plugin
-5. `window.load` statt `DOMContentLoaded` bei Divi-Animationen
-6. Divi Builder mit `et-fb`-Klasse oder `?et_fb=1` ausschließen
+- **Umlaute korrekt** — ä, ö, ü, ß
+- **Deutsch** — Kommentare und Erklärungen auf Deutsch
+- **Lokal** — Fonts, Libraries, Icons immer lokal einbinden (kein CDN ohne explizite Freigabe)
+- **DSGVO-konform** — kein Google Fonts CDN, kein externes Tracking ohne Consent
+- **Kommerziell nutzbar** — nur MIT / No-Charge / Apache 2.0 Libraries
+- **Sicherheit** — Nonces, Capability-Checks, Sanitization, Escaping bei jedem Plugin
+- **`window.load`** statt `DOMContentLoaded` für Divi-Animationen (wegen Lazy-Loading)
+- **Builder ausschließen** — `et-fb` Klasse + `?et_fb=1` URL-Parameter prüfen
+
+---
 
 ## Verwandte Projekte
 
 - [MGD-AI-Basic-Projektordner](https://github.com/MichaelGahnDESIGN/MGD-AI-Basic-Projektordner)
 - [MGD-DEV-Skill](https://github.com/MichaelGahnDESIGN/MGD-DEV-Skill)
 - [MGD-AI-PlayTest-Skill](https://github.com/MichaelGahnDESIGN/MGD-AI-PlayTest-Skill)
+
+---
+
+Repository: [github.com/MichaelGahnDESIGN/MGD-Divi5-Dev](https://github.com/MichaelGahnDESIGN/MGD-Divi5-Dev) — MIT Lizenz
