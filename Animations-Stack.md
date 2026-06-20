@@ -8,6 +8,7 @@
 |---------|---------|--------|-------|-----------|
 | Three.js | r175 | MIT | ~600 KB | 3D-Szenen im Browser |
 | GSAP + ScrollTrigger | 3.12.5+ | No-Charge | ~50 KB | Hochwertige Animationen |
+| GSAP SplitText | 3.12.5+ | No-Charge | ~8 KB | Textanimationen (Chars/Words/Lines) |
 | AOS | 2.3.4 | MIT | ~13 KB | Einfache Scroll-Einblendungen |
 | Lenis | 1.3.23 | MIT | ~10 KB | Smooth Scroll |
 | Vanilla Tilt.js | 1.8.1 | MIT | ~8 KB | 3D-Tilt-Hover-Effekte |
