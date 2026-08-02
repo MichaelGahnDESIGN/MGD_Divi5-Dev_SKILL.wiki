@@ -8,6 +8,7 @@ Diese Wiki übersetzt den Skill in klare Arbeitsabläufe für WordPress-, Divi- 
 - [WordPress: Plugin-Entwicklung sicher](WordPress-Plugin-Entwicklung-sicher)
 - [Divi 5: Visual Builder und Designsystem](Divi-5-Visual-Builder-und-Designsystem)
 - [Divi 5: Module und Erweiterungen](Divi-5-Module-und-Erweiterungen)
+- [Divi AI: sicher einsetzen](Divi-AI-sicher-einsetzen)
 - [KI-Agenten-Playbook für WordPress und Divi](KI-Agenten-Playbook-für-WordPress-und-Divi)
 - [Quellen und Pflege](Quellen-und-Pflege)
 
