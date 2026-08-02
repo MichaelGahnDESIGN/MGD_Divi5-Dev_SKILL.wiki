@@ -12,7 +12,11 @@ Das Einfügen eines Moduls hängt von der aktuellen Auswahl ab:
 - Eine ausgewählte Zeile: Divi kann eine neue Zeile erzeugen und dort das Modul platzieren.
 - Eine ausgewählte Sektion: Divi kann eine neue Sektion mit Zeile und Modul erzeugen.
 
-Deshalb immer zuerst die gewünschte Ebene auswählen und danach die Kommandozentrale nutzen. Bei Unsicherheit abbrechen und die Drahtgitteransicht öffnen.
+> [!WARNING]
+> **⚠️ FALLSTRICK** — Dasselbe Kommando erzeugt je nach Auswahl ein Modul, eine
+> Zeile oder eine ganze Sektion. Deshalb immer zuerst die gewünschte Ebene
+> auswählen und danach die Kommandozentrale nutzen. Bei Unsicherheit abbrechen
+> und die Drahtgitteransicht öffnen.
 
 ## Drahtgitteransicht
 

@@ -9,6 +9,11 @@ Bilder und Icons aus der WordPress-Mediathek vermeiden unnötige Drittanbieterau
 - Sind Kontakt-, Bestell- oder andere personenbezogene Daten im Screenshot sichtbar?
 - Passt es in Bildsprache und Seitenverhältnis zu den anderen Referenzen?
 
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Vor dem Einsetzen eines Bildes jede der vier Fragen
+> oben beantworten. Die dritte ist eine harte Grenze: Sind personenbezogene
+> Daten im Screenshot sichtbar, wird das Bild nicht verwendet.
+
 ## Alternativtexte
 
 Ein Alternativtext beschreibt den sichtbaren Informationsgehalt. Er ist kein Dateiname und kein Keyword-Stapel.
@@ -30,5 +35,9 @@ Die Mediathek ist nicht automatisch die beste Quelle für Icons. Gibt es dort ke
 Bildmodule erhalten ein natürliches Seitenverhältnis, moderaten Radius und einen weichen Schatten. Harte Beschnitte, starke Schlagschatten und wechselnde Eckenradien machen Referenzstrecken schnell unruhig.
 
 ## Prüfung auf Mobilgeräten
+
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Diese Prüfung erfolgt am echten Gerät oder in der
+> Phone-Ansicht des Builders, nicht im Kopf.
 
 In der Phone-Ansicht müssen Bilder vollständig sichtbar bleiben, Karten einspaltig werden und Text sowie Links ausreichend Abstand erhalten. Die Mindestzielgröße für Interaktionen soll 24 × 24 CSS-Pixel nicht unterschreiten.

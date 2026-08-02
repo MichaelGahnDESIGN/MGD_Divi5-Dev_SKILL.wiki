@@ -15,6 +15,10 @@ Rank Math ist ein Werkzeug, keine Ersatzstrategie. Vor der Konfiguration müssen
 
 ## Rank-Math-Workflow
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Diese Punkte werden in Rank Math nach der
+> Divi-Bearbeitung durchgegangen, nicht davor.
+
 Nach der Divi-Bearbeitung in Rank Math prüfen:
 
 ```text
@@ -25,7 +29,11 @@ Vorschau für Suchmaschinen und soziale Netzwerke
 Interne Links und lesbare Permalinks
 ```
 
-Globale Organisation- und Local-SEO-Angaben nur ändern, wenn Rechtsform, Adresse, Telefonnummer, Öffnungszeiten und verantwortliche Daten bestätigt sind. Ungeprüfte Schema-Daten sind ein Vertrauens- und Rechtsrisiko.
+> [!WARNING]
+> **⚠️ FALLSTRICK** — Globale Organisation- und Local-SEO-Angaben nur ändern,
+> wenn Rechtsform, Adresse, Telefonnummer, Öffnungszeiten und verantwortliche
+> Daten **bestätigt** sind. Ungeprüfte Schema-Daten sind ein Vertrauens- und
+> Rechtsrisiko: Sie erscheinen in Suchergebnissen als verbindliche Angabe.
 
 ## Redaktioneller Anspruch
 
