@@ -6,18 +6,22 @@ Diese Wiki ist eine praktische Arbeitsgrundlage für Website-Verantwortliche, En
 
 ## Für Nutzer: So bleiben Inhalte verlässlich
 
-WordPress, Plugins und Divi werden weiterentwickelt. Prüfe deshalb vor einem Update oder einer größeren Änderung immer, ob es aktuelle Hinweise der Hersteller gibt. Bei einer Website mit Shop, Formularen oder anderen personenbezogenen Daten gehören außerdem ein getestetes Backup und eine kurze Funktionsprüfung zum Standard.
-
-Wenn diese Wiki eine Aussage als **Annahme** markiert, ist sie noch nicht anhand einer offiziellen Quelle oder in der konkreten Installation bestätigt. Sie darf dann nicht als feste technische oder rechtliche Grundlage verwendet werden.
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — WordPress, Plugins und Divi werden weiterentwickelt. Prüfe deshalb vor einem Update oder einer größeren Änderung immer, ob es aktuelle Hinweise der Hersteller gibt. Bei einer Website mit Shop, Formularen oder anderen personenbezogenen Daten gehören außerdem ein getestetes Backup und eine kurze Funktionsprüfung zum Standard.
+>
+> Wenn diese Wiki eine Aussage als **Annahme** markiert, ist sie noch nicht anhand einer offiziellen Quelle oder in der konkreten Installation bestätigt. Sie darf dann nicht als feste technische oder rechtliche Grundlage verwendet werden.
 
 ## Für Entwickler und KI-Agenten: Quellenhierarchie
 
-1. **WordPress-Kern und öffentliche APIs:** offizielle WordPress-Developer-Dokumentation.
-2. **WordPress-Betrieb und Anwenderfragen:** offizielle WordPress.org-Dokumentation.
-3. **Divi 5 und Visual Builder:** offizielle Elegant-Themes-Hilfe und Dokumentation.
-4. **Projektbezogene Realität:** nur nach Prüfung in der konkreten, freigegebenen Staging- oder Produktionsumgebung.
-
-Blogbeiträge, Videos, Forenbeiträge und Suchergebnisse können beim Einstieg helfen, sind aber keine Grundlage für sicherheitskritische Implementierungen oder Aussagen über aktuelle Produktfunktionen.
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** —
+>
+> 1. **WordPress-Kern und öffentliche APIs:** offizielle WordPress-Developer-Dokumentation.
+> 2. **WordPress-Betrieb und Anwenderfragen:** offizielle WordPress.org-Dokumentation.
+> 3. **Divi 5 und Visual Builder:** offizielle Elegant-Themes-Hilfe und Dokumentation.
+> 4. **Projektbezogene Realität:** nur nach Prüfung in der konkreten, freigegebenen Staging- oder Produktionsumgebung.
+>
+> Blogbeiträge, Videos, Forenbeiträge und Suchergebnisse können beim Einstieg helfen, sind aber keine Grundlage für sicherheitskritische Implementierungen oder Aussagen über aktuelle Produktfunktionen.
 
 ## Offizielle Referenzen
 
@@ -66,11 +70,14 @@ Blogbeiträge, Videos, Forenbeiträge und Suchergebnisse können beim Einstieg h
 
 ## Regeln für KI-Agenten
 
-- Unbestätigte Aussagen immer sichtbar als **Annahme** kennzeichnen.
-- Bei unklaren oder sicherheitsrelevanten Punkten zuerst die Primärquelle prüfen; ohne bestätigte Grundlage nicht spekulieren.
-- Änderungen am produktiven System nur mit freigegebenem Rückfallweg vornehmen, etwa einem geprüften Backup.
-- Globale Layouts, Menüs, Header, Footer und Datenschutzfunktionen nicht ohne ausdrücklichen Auftrag verändern.
-- Externe Schriftarten, Skripte oder Medien nicht ohne Freigabe einbinden.
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** —
+>
+> - Unbestätigte Aussagen immer sichtbar als **Annahme** kennzeichnen.
+> - Bei unklaren oder sicherheitsrelevanten Punkten zuerst die Primärquelle prüfen; ohne bestätigte Grundlage nicht spekulieren.
+> - Änderungen am produktiven System nur mit freigegebenem Rückfallweg vornehmen, etwa einem geprüften Backup.
+> - Globale Layouts, Menüs, Header, Footer und Datenschutzfunktionen nicht ohne ausdrücklichen Auftrag verändern.
+> - Externe Schriftarten, Skripte oder Medien nicht ohne Freigabe einbinden.
 
 ## Kurzcheck
 
