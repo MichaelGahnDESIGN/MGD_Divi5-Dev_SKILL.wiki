@@ -4,14 +4,18 @@ Diese Wiki übersetzt den Skill in klare Arbeitsabläufe für WordPress-, Divi- 
 
 ## Einstieg
 
-- WordPress 7: Grundlagen und Betrieb *(in Arbeit)*
-- WordPress: Plugin-Entwicklung sicher *(in Arbeit)*
-- Divi 5: Visual Builder und Designsystem *(in Arbeit)*
-- Divi 5: Module und Erweiterungen *(in Arbeit)*
+- [WordPress 7: Grundlagen und Betrieb](WordPress-7-Grundlagen-und-Betrieb)
+- [WordPress: Plugin-Entwicklung sicher](Plugin-Entwicklung-sicher)
+- [Divi 5: Visual Builder und Designsystem](Divi-5-Visual-Builder-und-Designsystem)
+- [Divi 5: Module und Erweiterungen](Divi-5-Module-und-Erweiterungen)
 - [Divi 5: Presets und Designvarianten](Divi-5-Presets-und-Designvarianten)
 - [Divi AI: sicher einsetzen](Divi-AI-sicher-einsetzen)
-- KI-Agenten-Playbook für WordPress und Divi *(in Arbeit)*
+- [KI-Agenten-Playbook für WordPress und Divi](KI-Agenten-Playbook-für-WordPress-und-Divi)
 - [Quellen und Pflege](Quellen-und-Pflege)
+
+> **Stand: 3. August 2026.** Die Seiten oben sind nutzbare Arbeitsgrundlagen. Versionsabhängige
+> Aussagen prüfst du vor einem Update trotzdem immer in der aktuellen Herstellerdokumentation und
+> in der konkret freigegebenen Installation.
 
 ## Grundsatz
 
