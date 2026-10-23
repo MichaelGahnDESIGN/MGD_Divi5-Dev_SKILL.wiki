@@ -2,6 +2,11 @@
 
 Diese Wiki übersetzt den Skill in klare Arbeitsabläufe für WordPress-, Divi- und Agenturprojekte.
 
+## Fast-dev und Releases · 23. Oktober 2026
+
+- [Fast-dev installieren und Releases abschließen](Fast-Dev-und-Releases)
+- [Release v1.6.0](https://github.com/MichaelGahnDESIGN/MGD_Divi5-Dev_SKILL/releases/tag/v1.6.0)
+
 ## Einstieg
 
 - [WordPress 7: Grundlagen und Betrieb](WordPress-7-Grundlagen-und-Betrieb)

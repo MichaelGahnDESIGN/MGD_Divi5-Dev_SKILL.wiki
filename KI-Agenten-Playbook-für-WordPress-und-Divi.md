@@ -33,3 +33,11 @@
 - [Sicher im Divi 5 Visual Builder arbeiten](Sicher-im-Divi-5-Visual-Builder-arbeiten)
 - [SEO mit Rank Math für Divi Seiten](SEO-mit-Rank-Math-für-Divi-Seiten)
 - [Quellen und Pflege](Quellen-und-Pflege)
+
+
+## Schnell umsetzen und abschließen
+
+Für freigegebene kurze Schritte gibt es seit v1.6.0 den mitgelieferten
+[Fast-dev-Begleiter](Fast-Dev-und-Releases). Er ersetzt keine Divi-Schutzgrenze.
+Ein Release-Auftrag schließt Version, geprüftes Paket, Tag und GitHub-Release ein;
+Website-Deployment und Wartungsmodus bleiben getrennt zu behandeln.
