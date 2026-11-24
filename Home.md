@@ -2,6 +2,10 @@
 
 Diese Wiki übersetzt den Skill in klare Arbeitsabläufe für WordPress-, Divi- und Agenturprojekte.
 
+## Erweiterte Skills automatisch abgleichen
+
+Die Erstinstallation richtet Hallmark, ECC Core und Superpowers aus ihren offiziellen Quellen ein; der lokale Skill-Update-Ablauf aktualisiert sie mit. Hallmark wird nur für neue, ausdrücklich beauftragte Seiten eingesetzt: Bestehende Divi-Layouts, Theme-Builder-Vorlagen, Child-Themes und Markenrichtlinien bleiben geschützt.
+
 ## Fast-dev und Releases · 23. Oktober 2026
 
 - [Fast-dev installieren und Releases abschließen](Fast-Dev-und-Releases)
